@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Md. Adil Chowdhury | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // Navbar Toggle Script
+      function toggleMenu() {
+        const menu = document.getElementById("mobile-menu");
+        menu.classList.toggle("hidden");
+      }
+    </script>
+  </head>
+
+  <body class="bg-black text-gray-200 font-sans">
+    <!-- Navbar -->
+    <header class="bg-gray-900 shadow-md fixed w-full z-10">
+      <div class="max-w-6xl mx-auto flex justify-between items-center py-4 px-6">
+        <h1 class="text-2xl font-bold text-purple-400">Md. Adil Chowdhury</h1>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden md:flex space-x-6">
+          <a href="#about" class="hover:text-purple-400">About</a>
+          <a href="#skills" class="hover:text-purple-400">Skills</a>
+          <a href="#education" class="hover:text-purple-400">Education</a>
+          <a href="#internship" class="hover:text-purple-400">Internship</a>
+          <a href="#contact" class="hover:text-purple-400">Contact</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button
+          onclick="toggleMenu()"
+          class="md:hidden text-purple-400 focus:outline-none"
+          aria-label="Toggle Menu"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-7 h-7">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 5.25h16.5M3.75 12h16.5M3.75 18.75h16.5"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav id="mobile-menu" class="hidden bg-gray-800 md:hidden flex-col space-y-2 py-3 px-6">
+        <a href="#about" class="block hover:text-purple-400">About</a>
+        <a href="#skills" class="block hover:text-purple-400">Skills</a>
+        <a href="#education" class="block hover:text-purple-400">Education</a>
+        <a href="#internship" class="block hover:text-purple-400">Internship</a>
+        <a href="#contact" class="block hover:text-purple-400">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 bg-gradient-to-r from-black via-gray-900 to-purple-900 text-white text-center px-4">
+      <div class="max-w-3xl mx-auto">
+        <div class="flex justify-center">
+          <div class="w-48 h-48 rounded-full border-4 border-purple-400 overflow-hidden">
+            <img
+              src="image/WhatsApp Image 2025-11-10 at 16.34.30_e7142375.jpg"
+              alt="Md. Adil Chowdhury"
+              class="w-full h-full object-cover"
+              style="object-position: top center;"
+            />
+          </div>
+        </div>
+
+        <h2 class="text-3xl sm:text-4xl font-bold mb-2 text-purple-400">
+          MERN Frontend Web Developer
+        </h2>
+        <p class="text-base sm:text-lg text-gray-300">
+          Passionate MERN Frontend Developer & Intern at BdCalling Academy.
+        </p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-900 px-4">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-8 text-purple-400">About Me</h2>
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <p class="text-lg leading-relaxed text-gray-300">
+              I aim to work with an organization where I can explore my skills and contribute
+              to quality and growth-oriented projects. I want to build a dynamic and challenging
+              career that helps me grow professionally as a web developer.
+            </p>
+          </div>
+          <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-3 text-purple-400">Personal Info</h3>
+            <ul class="space-y-2 text-gray-300 text-sm sm:text-base">
+              <li><strong>Name:</strong> Md. Adil Chowdhury</li>
+              <li><strong>Date of Birth:</strong> 12/06/2005</li>
+              <li><strong>Gender:</strong> Male</li>
+              <li><strong>Status:</strong> Unmarried</li>
+              <li><strong>Nationality:</strong> Bangladesh</li>
+              <li><strong>Location:</strong> Kharizzama, Galachipa, Patuakhali</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 bg-black px-4">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-8 text-purple-400">Skills & Capabilities</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-gray-900 p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-3 text-purple-400">Technical Skills</h3>
+            <ul class="list-disc list-inside space-y-2 text-gray-300 text-sm sm:text-base">
+              <li>HTML5, CSS3, Tailwind CSS</li>
+              <li>JavaScript, React.js, Bootstrap</li>
+              <li>MS Word, Excel, PowerPoint</li>
+              <li>Internet Browsing, Email</li>
+            </ul>
+          </div>
+          <div class="bg-gray-900 p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-3 text-purple-400">Capabilities</h3>
+            <ul class="list-disc list-inside space-y-2 text-gray-300 text-sm sm:text-base">
+              <li>Energetic, hardworking, goal-oriented</li>
+              <li>Ability to plan, organize, lead, and control</li>
+              <li>Enjoy working under pressure</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-16 bg-gray-900 px-4">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-8 text-purple-400">Education</h2>
+        <div class="space-y-6">
+          <div class="p-6 bg-gray-800 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold text-purple-400">
+              Diploma in Engineering (CST)
+            </h3>
+            <p class="text-gray-300 mt-2 text-sm sm:text-base">
+              <strong>Institute:</strong> Patuakhali Polytechnic Institute<br />
+              <strong>Duration:</strong> 2022 – Present (8th Semester Running)<br />
+              <strong>Expected Completion:</strong> 2026<br />
+              <strong>Board:</strong> BTEB, Dhaka
+            </p>
+          </div>
+          <div class="p-6 bg-gray-800 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold text-purple-400">
+              Secondary School Certificate (S.S.C)
+            </h3>
+            <p class="text-gray-300 mt-2 text-sm sm:text-base">
+              <strong>Institute:</strong> Kharizzama Ishaq Secondary School<br />
+              <strong>Group:</strong> Science<br />
+              <strong>Passing Year:</strong> 2022<br />
+              <strong>Board:</strong> Barishal
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internship Section -->
+    <section id="internship" class="py-16 bg-black px-4">
+      <div class="max-w-5xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-8 text-purple-400">Internship Experience</h2>
+        <div class="p-6 bg-gray-900 rounded-lg shadow-lg inline-block text-left">
+          <h3 class="text-xl font-semibold text-purple-400">
+            MERN Frontend Web Development Intern
+          </h3>
+          <p class="text-gray-300 mt-2 text-sm sm:text-base">
+            <strong>Organization:</strong> BdCalling Academy<br />
+            <strong>Duration:</strong> September 2025 – Present<br />
+            <strong>Role:</strong> MERN Frontend Web Development Intern
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-900 text-center px-4">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl font-bold mb-8 text-purple-400">Contact Me</h2>
+        <p class="text-base sm:text-lg text-gray-300 mb-6">
+          Feel free to reach out via email or phone!
+        </p>
+        <p class="text-base sm:text-lg">
+          📧
+          <a href="mailto:chowdhuryadil256@gmail.com" class="text-purple-400 underline">chowdhuryadil256@gmail.com</a><br />
+          📱 01882611022
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-center py-4 border-t border-purple-500">
+      <p class="text-gray-400 text-sm sm:text-base">
+        &copy; 2025 Md. Adil Chowdhury. All rights reserved.
+      </p>
+    </footer>
+  </body>
+</html>
